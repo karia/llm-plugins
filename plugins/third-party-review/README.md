@@ -6,6 +6,6 @@ The reviewer gives a verdict first and lists only problems that should block the
 
 By default the reviewer is a subagent of the requesting session. An external coding agent is launched only when the requester asks for one.
 
-Findings come back in a result file rather than as GitHub comments. A review posted straight to a pull request leaves comments on someone else's work and sends notifications before the author has read a word of it. The result file is written into an Obsidian note where one is available, and under `~/Documents/` otherwise.
+Findings come back in a result file rather than as GitHub comments. A review posted straight to a pull request leaves comments on someone else's work and sends notifications before the author has read a word of it. The result file goes to the location that the requester's instructions (for example `CLAUDE.md`) set for review results. Without one, it is written into an Obsidian note where one is available, and under `~/Documents/` otherwise.
 
 The pull request stays in draft from the start of the review until the end. Whether to take it out of draft after that is decided by the `pr-flow` skill.
